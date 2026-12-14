@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Lançador do ARA 452 Roda — só biblioteca padrão, sem instalar nada."""
+
+import os
+import sys
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RAIZ, "src"))
+
+from roda.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())

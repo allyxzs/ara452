@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#1b2440"/>
+<circle cx="688" cy="118" r="86" fill="none" stroke="#e8dcc0" stroke-width="5"/>
+<circle cx="688" cy="118" r="10" fill="#c9a227"/>
+<line x1="688" y1="118" x2="774.0" y2="118.0" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="763.0" y="116.0" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="748.8" y2="178.8" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="737.8" y="176.8" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="688.0" y2="204.0" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="677.0" y="202.0" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="627.2" y2="178.8" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="616.2" y="176.8" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="602.0" y2="118.0" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="591.0" y="116.0" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="627.2" y2="57.2" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="616.2" y="55.2" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="688.0" y2="32.0" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="677.0" y="30.0" width="22" height="18" rx="4" fill="#b3402e"/>
+<line x1="688" y1="118" x2="748.8" y2="57.2" stroke="#8fa0c4" stroke-width="2"/>
+<rect x="737.8" y="55.2" width="22" height="18" rx="4" fill="#b3402e"/>
+<text x="48" y="58" font-family="Georgia, serif" font-size="30" fill="#f4ead2">ARA 452 · Roda</text>
+<text x="48" y="86" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#c9bfa5">Gira sem perder ninguém — nota de cada cabine da demo</text>
+<text x="48" y="144" font-family="monospace" font-size="15" fill="#f4ead2">GET /pedidos</text>
+<rect x="48" y="152" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="152" width="420" height="14" rx="7" fill="#3e7d5b"/>
+<text x="480" y="165" font-family="monospace" font-size="15" fill="#f4ead2">100</text>
+<text x="48" y="196" font-family="monospace" font-size="15" fill="#f4ead2">GET /clientes</text>
+<rect x="48" y="204" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="204" width="214" height="14" rx="7" fill="#b3402e"/>
+<text x="480" y="217" font-family="monospace" font-size="15" fill="#f4ead2">51</text>
+<text x="48" y="248" font-family="monospace" font-size="15" fill="#f4ead2">GET /produtos</text>
+<rect x="48" y="256" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="256" width="315" height="14" rx="7" fill="#b3402e"/>
+<text x="480" y="269" font-family="monospace" font-size="15" fill="#f4ead2">75</text>
+<text x="48" y="300" font-family="monospace" font-size="15" fill="#f4ead2">GET /eventos</text>
+<rect x="48" y="308" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="308" width="214" height="14" rx="7" fill="#b3402e"/>
+<text x="480" y="321" font-family="monospace" font-size="15" fill="#f4ead2">51</text>
+<text x="48" y="352" font-family="monospace" font-size="15" fill="#f4ead2">GET /faturas</text>
+<rect x="48" y="360" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="360" width="369" height="14" rx="7" fill="#d97b2f"/>
+<text x="480" y="373" font-family="monospace" font-size="15" fill="#f4ead2">88</text>
+<text x="48" y="404" font-family="monospace" font-size="15" fill="#f4ead2">GET /relatorios</text>
+<rect x="48" y="412" width="420" height="14" rx="7" fill="#2c3757"/>
+<rect x="48" y="412" width="193" height="14" rx="7" fill="#b3402e"/>
+<text x="480" y="425" font-family="monospace" font-size="15" fill="#f4ead2">46</text>
+<text x="48" y="448" font-family="Georgia, serif" font-size="17" fill="#e8dcc0">Nota da roda: 68,5/100 — Gira, mas range · 12 achados em 6 cabines</text>
+</svg>

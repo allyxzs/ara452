@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Permissão do lançador
+        run: chmod +x bin/ara452
+      - name: Testes
+        run: make test
+      - name: Gráfico confere byte a byte
+        run: |
+          ./bin/ara452 grafico /tmp/grafico.svg
+          diff assets/grafico.svg /tmp/grafico.svg
+      - name: Demo e scan do exemplo
+        run: |
+          ./bin/ara452 demo
+          ./bin/ara452 scan exemplo
